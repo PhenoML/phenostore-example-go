@@ -3,9 +3,9 @@ module github.com/phenoml/phenostore-example-go
 go 1.27.3
 
 require (
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/huh/spinner v0.0.0-20260223110133-9dc45e34a40b
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/joho/godotenv v1.5.1
 	github.com/phenoml/phenostore-sdk-go v0.3.0
 )
